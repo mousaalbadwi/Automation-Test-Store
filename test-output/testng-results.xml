@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-15T15:31:19 GMT+03:00" name="Default suite" finished-at="2026-03-15T15:31:57 GMT+03:00" duration-ms="38810">
+    <groups>
+    </groups>
+    <test started-at="2026-03-15T15:31:19 GMT+03:00" name="Default test" finished-at="2026-03-15T15:31:57 GMT+03:00" duration-ms="38810">
+      <class name="tests.RegisterTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:19 GMT+03:00" name="setUp" finished-at="2026-03-15T15:31:22 GMT+03:00" duration-ms="3259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMissingFirstName()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:22 GMT+03:00" name="testMissingFirstName" description="Registration fails when First Name is missing" finished-at="2026-03-15T15:31:26 GMT+03:00" duration-ms="4147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMissingFirstName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:26 GMT+03:00" name="tearDown" finished-at="2026-03-15T15:31:26 GMT+03:00" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:26 GMT+03:00" name="setUp" finished-at="2026-03-15T15:31:29 GMT+03:00" duration-ms="3114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMissingPrivacyAgreement()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:29 GMT+03:00" name="testMissingPrivacyAgreement" description="Registration fails without agreeing to privacy policy" finished-at="2026-03-15T15:31:33 GMT+03:00" duration-ms="3815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMissingPrivacyAgreement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:33 GMT+03:00" name="tearDown" finished-at="2026-03-15T15:31:33 GMT+03:00" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:33 GMT+03:00" name="setUp" finished-at="2026-03-15T15:31:36 GMT+03:00" duration-ms="2879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPasswordsDoNotMatch()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:36 GMT+03:00" name="testPasswordsDoNotMatch" description="Registration fails when passwords do not match" finished-at="2026-03-15T15:31:41 GMT+03:00" duration-ms="4833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordsDoNotMatch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:41 GMT+03:00" name="tearDown" finished-at="2026-03-15T15:31:41 GMT+03:00" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:41 GMT+03:00" name="setUp" finished-at="2026-03-15T15:31:44 GMT+03:00" duration-ms="2649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulRegistration()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:44 GMT+03:00" name="testSuccessfulRegistration" description="Successful registration with random valid data" finished-at="2026-03-15T15:31:57 GMT+03:00" duration-ms="13275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@4f6ee6e4]" started-at="2026-03-15T15:31:57 GMT+03:00" name="tearDown" finished-at="2026-03-15T15:31:57 GMT+03:00" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegisterTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

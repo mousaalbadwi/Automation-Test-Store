@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-26T15:02:02 GMT+03:00" name="Default suite" finished-at="2026-01-26T15:02:28 GMT+03:00" duration-ms="25267">
+    <groups>
+    </groups>
+    <test started-at="2026-01-26T15:02:02 GMT+03:00" name="Default test" finished-at="2026-01-26T15:02:28 GMT+03:00" duration-ms="25267">
+      <class name="tests.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTests@72057ecf]" started-at="2026-01-26T15:02:02 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:05 GMT+03:00" duration-ms="2231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validUserCanLogin()[pri:0, instance:tests.LoginTests@72057ecf]" started-at="2026-01-26T15:02:05 GMT+03:00" name="validUserCanLogin" finished-at="2026-01-26T15:02:05 GMT+03:00" duration-ms="283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validUserCanLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTests@72057ecf]" started-at="2026-01-26T15:02:05 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:05 GMT+03:00" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTests -->
+      <class name="tests.RemoveFromCartTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RemoveFromCartTests@a514af7]" started-at="2026-01-26T15:02:05 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:07 GMT+03:00" duration-ms="1707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanRemoveProductFromCart()[pri:0, instance:tests.RemoveFromCartTests@a514af7]" started-at="2026-01-26T15:02:07 GMT+03:00" name="userCanRemoveProductFromCart" finished-at="2026-01-26T15:02:07 GMT+03:00" duration-ms="529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanRemoveProductFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RemoveFromCartTests@a514af7]" started-at="2026-01-26T15:02:07 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:08 GMT+03:00" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RemoveFromCartTests -->
+      <class name="tests.LogoutTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LogoutTests@6b927fb]" started-at="2026-01-26T15:02:08 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:09 GMT+03:00" duration-ms="1680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanLogoutSuccessfully()[pri:0, instance:tests.LogoutTests@6b927fb]" started-at="2026-01-26T15:02:09 GMT+03:00" name="userCanLogoutSuccessfully" finished-at="2026-01-26T15:02:10 GMT+03:00" duration-ms="1045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanLogoutSuccessfully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LogoutTests@6b927fb]" started-at="2026-01-26T15:02:10 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:10 GMT+03:00" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LogoutTests -->
+      <class name="tests.LockedOutUserTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LockedOutUserTests@3e58a80e]" started-at="2026-01-26T15:02:10 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:12 GMT+03:00" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lockedOutUserCannotLogin()[pri:0, instance:tests.LockedOutUserTests@3e58a80e]" started-at="2026-01-26T15:02:12 GMT+03:00" name="lockedOutUserCannotLogin" finished-at="2026-01-26T15:02:12 GMT+03:00" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedOutUserCannotLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LockedOutUserTests@3e58a80e]" started-at="2026-01-26T15:02:12 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:13 GMT+03:00" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LockedOutUserTests -->
+      <class name="tests.NegativeLoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NegativeLoginTests@4fb61f4a]" started-at="2026-01-26T15:02:13 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:14 GMT+03:00" duration-ms="1624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCannotLoginWithInvalidCredentials()[pri:0, instance:tests.NegativeLoginTests@4fb61f4a]" started-at="2026-01-26T15:02:14 GMT+03:00" name="userCannotLoginWithInvalidCredentials" finished-at="2026-01-26T15:02:14 GMT+03:00" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCannotLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NegativeLoginTests@4fb61f4a]" started-at="2026-01-26T15:02:14 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:15 GMT+03:00" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NegativeLoginTests -->
+      <class name="tests.CartNavigationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartNavigationTests@4fb0f2b9]" started-at="2026-01-26T15:02:15 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:16 GMT+03:00" duration-ms="1730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanNavigateBackToProductsFromCart()[pri:0, instance:tests.CartNavigationTests@4fb0f2b9]" started-at="2026-01-26T15:02:16 GMT+03:00" name="userCanNavigateBackToProductsFromCart" finished-at="2026-01-26T15:02:17 GMT+03:00" duration-ms="508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanNavigateBackToProductsFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartNavigationTests@4fb0f2b9]" started-at="2026-01-26T15:02:17 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:17 GMT+03:00" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CartNavigationTests -->
+      <class name="tests.NegativeCheckoutMissingFirstNameTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NegativeCheckoutMissingFirstNameTests@79924b]" started-at="2026-01-26T15:02:17 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:19 GMT+03:00" duration-ms="1767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCannotCheckoutWithoutFirstName()[pri:0, instance:tests.NegativeCheckoutMissingFirstNameTests@79924b]" started-at="2026-01-26T15:02:19 GMT+03:00" name="userCannotCheckoutWithoutFirstName" finished-at="2026-01-26T15:02:20 GMT+03:00" duration-ms="754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCannotCheckoutWithoutFirstName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NegativeCheckoutMissingFirstNameTests@79924b]" started-at="2026-01-26T15:02:20 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:20 GMT+03:00" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NegativeCheckoutMissingFirstNameTests -->
+      <class name="tests.CartTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTests@4a94ee4]" started-at="2026-01-26T15:02:23 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:24 GMT+03:00" duration-ms="1610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanAddProductToCart()[pri:0, instance:tests.CartTests@4a94ee4]" started-at="2026-01-26T15:02:24 GMT+03:00" name="userCanAddProductToCart" finished-at="2026-01-26T15:02:25 GMT+03:00" duration-ms="390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanAddProductToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTests@4a94ee4]" started-at="2026-01-26T15:02:25 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:25 GMT+03:00" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CartTests -->
+      <class name="tests.CheckoutTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CheckoutTests@7b9a4292]" started-at="2026-01-26T15:02:20 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:22 GMT+03:00" duration-ms="1839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanCompleteCheckoutSuccessfully()[pri:0, instance:tests.CheckoutTests@7b9a4292]" started-at="2026-01-26T15:02:22 GMT+03:00" name="userCanCompleteCheckoutSuccessfully" finished-at="2026-01-26T15:02:22 GMT+03:00" duration-ms="929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanCompleteCheckoutSuccessfully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTests@7b9a4292]" started-at="2026-01-26T15:02:22 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:23 GMT+03:00" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CheckoutTests -->
+      <class name="tests.NegativeCheckoutTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NegativeCheckoutTests@4cc451f2]" started-at="2026-01-26T15:02:25 GMT+03:00" name="setUp" finished-at="2026-01-26T15:02:27 GMT+03:00" duration-ms="1872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCannotCheckoutWithMissingPostalCode()[pri:0, instance:tests.NegativeCheckoutTests@4cc451f2]" started-at="2026-01-26T15:02:27 GMT+03:00" name="userCannotCheckoutWithMissingPostalCode" finished-at="2026-01-26T15:02:27 GMT+03:00" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCannotCheckoutWithMissingPostalCode -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NegativeCheckoutTests@4cc451f2]" started-at="2026-01-26T15:02:27 GMT+03:00" name="tearDown" finished-at="2026-01-26T15:02:28 GMT+03:00" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NegativeCheckoutTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
